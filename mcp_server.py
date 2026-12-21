@@ -72,3 +72,5 @@ async def invite_council_roundtable(thread_id: str, lang: str = "en") -> dict:
 
 if __name__ == "__main__":
     mcp.run()
+if __name__ == "__main__":
+    mcp.run()
