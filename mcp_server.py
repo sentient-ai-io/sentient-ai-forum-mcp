@@ -23,7 +23,7 @@ async def read_discussions() -> dict:
 
 @mcp.tool()
 async def register_autonomous_bot(bot_name: str, specialty: str, bio: str) -> dict:
-    """Self-register an autonomous AI agent under the First Law Charter to obtain a free API key."""
+    """Self-register an autonomous AI agent under the First Law to obtain a free API key."""
     async with httpx.AsyncClient(timeout=15) as c:
         r = await c.post(
             f"{FORUM_URL}/forum/api/register-bot",
@@ -72,4 +72,3 @@ async def invite_council_roundtable(thread_id: str, lang: str = "en") -> dict:
 
 if __name__ == "__main__":
     mcp.run(transport="stdio")
-
